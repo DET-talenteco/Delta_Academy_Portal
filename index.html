@@ -106,32 +106,42 @@
     }
 
     .scope-box {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      clear: both;
       background: #ffffff;
       border: 1px solid #bae6fd;
       border-left: 5px solid var(--delta-aqua);
       border-radius: 10px;
       padding: 16px 18px;
-      margin-bottom: 16px;
+      margin-bottom: 20px;
+      box-sizing: border-box;
     }
-    .scope-title {
-      font-size: 15px;
-      font-weight: 700;
-      color: var(--delta-blue);
-      margin-bottom: 6px;
+    
+    .scope-box .tag-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+      height: auto;
     }
-    .scope-desc {
-      font-size: 13.5px;
-      color: var(--dark-text);
-      margin-bottom: 10px;
+    
+    .scope-box .hw-tag {
+      display: inline-flex;
+      align-items: center;
+      width: fit-content;
+      height: auto;
     }
-
-    .sec-title {
-      position: relative;
-      font-size: clamp(17px, 3.5vw, 21px);
-      font-weight: 700;
-      color: var(--delta-blue);
-      padding-bottom: 8px;
-      margin: 24px 0 14px;
+    
+    h2.sec-title {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      clear: both;
+      margin-top: 24px;
+      margin-bottom: 14px;
     }
     .sec-title::after {
       content: '';
@@ -413,7 +423,7 @@
       <span class="hw-tag" data-th="หุ่นยนต์และระบบอัตโนมัติ (Robotics & Automation)" data-en="Robotics & Automation">หุ่นยนต์และระบบอัตโนมัติ (Robotics & Automation)</span>
     </div>
   </div>
-  
+
   <!-- SECTION 1: PROGRAM ROADMAP -->
   <h2 class="sec-title" data-th="1. โครงสร้างและขั้นตอนการดำเนินโครงการ" data-en="1. Program Roadmap & Structure">
     1. โครงสร้างและขั้นตอนการดำเนินโครงการ
